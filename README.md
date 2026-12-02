@@ -1,1 +1,1 @@
-wassup
+<img src="https://capsule-render.vercel.app/api?type=blur&height=400&color=gradient&section=header&reversal=true&text=Hi%2C+I%27m+Fathan+Akbar+Nashrullah&textBg=false&fontColor=FFFF&fontSize=40&fontAlign=50&fontAlignY=50&animation=twinkling&rotate=0&strokeWidth=0&desc=A+Web+and+Mobile+Developer&descSize=23&descAlign=50&descAlignY=60"/>
