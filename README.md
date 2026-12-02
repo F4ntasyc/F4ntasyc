@@ -1,41 +1,47 @@
-## Building in public
-
-<div align="center">
-
-# Lavmort
-
-> Technical founder
+## Systems profile
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=f4ntasyc&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212239782%3Fv%3D4" alt="f4ntasyc hero visual" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=f4ntasyc"><img src="https://www.gitskins.com/api/section/hero?username=f4ntasyc&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212239782%3Fv%3D4" alt="f4ntasyc hero visual" /></a>
 </p>
 
-</div>
+**Lavmort** · Frontend or full-stack engineer
 
-## The point of view
+## Runtime notes
 
-> Building useful things and learning in public.
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 5
+COMMUNITY   = 1 followers</code></pre>
 
-- 👥 **1** followers · **2** following
+Building useful things and learning in public.
 
-*Small, useful work over vague claims.*
+## Service toolkit
 
-## Products and proof
+<p><code>f4ntasyc@github:~$ toolbox --list</code></p>
 
-<table>
-<tr><td width="32%"><b><a href="https://github.com/F4ntasyc/F4ntasyc">F4ntasyc</a></b></td><td>A selected project from this GitHub profile.<br/><sub>open source · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/F4ntasyc/Threat-Modeling">Threat-Modeling</a></b></td><td>A selected project from this GitHub profile.<br/><sub>open source · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/F4ntasyc/cheatshare">cheatshare</a></b></td><td>A selected project from this GitHub profile.<br/><sub>JavaScript · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/F4ntasyc/INVESTYUK">INVESTYUK</a></b></td><td>A selected project from this GitHub profile.<br/><sub>TypeScript · 0 stars</sub></td></tr>
-</table>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=f4ntasyc&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212239782%3Fv%3D4" alt="f4ntasyc stack visual" />
+</p>
 
-## Momentum
+## System signals
 
 <table>
 <tr><td align="center"><b>5</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>149</b><br/><sub>contributions</sub></td></tr>
 </table>
 
-## Start a conversation
+## Reliable work
+
+- [F4ntasyc](https://github.com/F4ntasyc/F4ntasyc) — open source · 0 stars
+- [Threat-Modeling](https://github.com/F4ntasyc/Threat-Modeling) — open source · 0 stars
+- [cheatshare](https://github.com/F4ntasyc/cheatshare) — JavaScript · 0 stars
+- [INVESTYUK](https://github.com/F4ntasyc/INVESTYUK) — TypeScript · 0 stars
+- [humana-web](https://github.com/F4ntasyc/humana-web) — Java · 0 stars
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=f4ntasyc&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212239782%3Fv%3D4" alt="f4ntasyc heatmap visual" />
+</p>
+
+## Open a channel
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/social?username=f4ntasyc&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F212239782%3Fv%3D4" alt="f4ntasyc social visual" />
@@ -43,4 +49,4 @@
 
 <a href="https://github.com/f4ntasyc">GitHub</a>
 
-<p align="center"><sub>Lavmort · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Lavmort · Backend profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=f4ntasyc">GitSkins</a></sub></p>
